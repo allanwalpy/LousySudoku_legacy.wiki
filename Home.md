@@ -1,4 +1,6 @@
-Welcome to the LousySudoku wiki!
+# Welcome to the LousySudoku wiki!
+
+## Требования
 
 * Программа должна работать со стандартными судоку размеров 9x9, 16x16, 25x25
 * Возможность загрузить судоку из файла
@@ -10,3 +12,11 @@ Welcome to the LousySudoku wiki!
 * Интерфейс в ввиде оконного приложения
 * Пользователь вводит число
 * После ввода числа, отображается правильно оно введено или нет
+
+## Порядок компиляции
+Используются PascalABC.Net и VisualStudio
+* Скомпилировать 'filereader.pas', 'stringify.pas'
+* Скомпилировать 'LousySudoku\LousySudoku.sln'
+* Скомпилировать 'SudokuWPFInterface\WpfApplication1.sln'
+* Запустить 'WpfApplication1.exe'
+* ...
