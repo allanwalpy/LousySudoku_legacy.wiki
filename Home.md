@@ -18,7 +18,7 @@
 
 ## Порядок компиляции
 Используются PascalABC.Net и VisualStudio
-* Скомпилировать 'data\filereader.pas', 'data\stringify.pas'
+* Скомпилировать 'data\filereader.pas', 'data\stringify.pas', 'data\block\standart.pas'
 * Скомпилировать 'LousySudoku\LousySudoku.sln'
 * Скомпилировать 'SudokuWPFInterface\WpfApplication1.sln'
 * Запустить 'WpfApplication1.exe'
