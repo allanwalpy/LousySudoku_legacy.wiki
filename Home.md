@@ -1,5 +1,7 @@
 # Welcome to the LousySudoku wiki!
 
+## [Download](https://github.com/AndreyLysenkov/LousySudoku/releases)
+
 ## Требования
 
 * Программа должна работать со стандартными судоку размеров 9x9, 16x16, 25x25
